@@ -1,0 +1,3 @@
+只留 setDefaultButton(loginButton)，刪掉 passField.addActionListener(...)，
+讓不管是帳號欄還是密碼欄按 Enter 都能統一觸發按鈕，程式碼也更乾淨，
+並添加了「未輸入帳密」的防呆檢查
